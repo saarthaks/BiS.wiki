@@ -1,1 +1,1 @@
-Welcome to the BiS wiki!
+Welcome to the Brains in Silicon wiki!
