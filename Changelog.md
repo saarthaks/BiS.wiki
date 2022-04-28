@@ -8,3 +8,7 @@
 * Fixing typo on main page
 * Tweaking Research page's project titles
 * Adding new publication
+
+## 04/28/22
+* Adding Positions webpage and link on navigation bar
+* Updating some packages
