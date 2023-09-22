@@ -1,4 +1,4 @@
-**Step 0.** Call `npm run` in the project folder to test the updates locally.
+**Step 0.** Call `npm run develop` in the project folder to test the updates locally.
 
 **Step 1.** Call `gatsby build --prefix-paths` in the project folder to build the static website files that will be uploaded to Stanford's [AFS](https://uit.stanford.edu/service/afs). These files are saved in the project folder's subdirectory, `/public`.
 
