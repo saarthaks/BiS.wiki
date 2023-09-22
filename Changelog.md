@@ -18,3 +18,9 @@
 * Updated the figure and caption for the second project, "Parallel Computing in 3D"
 * Rewrote Positions page with project descriptions. MICRONS project still needs link to Seed Grant funding.
 * Edited the `gatsby-node.js` file to include a forced cache invalidation according to this [Stack Exchange](https://stackoverflow.com/questions/58223669/cache-busting-page-data-json-files-in-gatsby) and added the `<meta http-equiv="Cache-control" content="no-cache">` tag to the main `index.html` file, just inside the `<html>` tag, according to this [Stack Exchange](https://stackoverflow.com/questions/4480304/how-to-set-http-headers-for-cache-control).
+
+## 09/22/23
+* Added Louis and Kyrus to Team page.
+* Moved Eric to Alumni page.
+* Added Kaili to Alumni page.
+* Updated workplaces.
