@@ -24,3 +24,7 @@
 * Moved Eric to Alumni page.
 * Added Kaili to Alumni page.
 * Updated workplaces.
+
+## 08/04/24
+* Removed Louis from Team page.
+* Added to publications and updated old PDFs.
